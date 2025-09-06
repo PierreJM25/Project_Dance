@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Academia de danza en Perú. Clases de caporales, festejo, huaylarsh y más. Modalidad presencial y online.">
+  <title>Danza Perú</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <div class="logo">Danza Perú</div>
+      <nav>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#features">Por qué elegirnos</a></li>
+          <li><a href="#clases">Clases</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <a class="cta" href="#contacto">Inscribirme</a>
+    </div>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="eyebrow">Academia de Danza • Clases presenciales y online</div>
+        <h1>Descubre la pasión por la danza y transforma tu cuerpo y mente</h1>
+        <p class="lead">Sesiones para todos los niveles, desde principiantes hasta expertos. Profesores profesionales, ambiente seguro y horarios flexibles.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#contacto">Inscríbete ahora</a>
+          <a class="btn-ghost" href="#clases">Ver clases</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <div><strong>Próxima clase:</strong><br>Caporales — Sábado 10:00 AM</div>
+        <div style="margin-top:10px;color:var(--muted);font-size:14px">Reserva tu cupo hoy y obtén 10% de descuento.</div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-title">¿Por qué elegirnos?</div>
+        <div class="section-sub">Metodología comprobada, instructores certificados y una comunidad que te impulsa a mejorar.</div>
+      </div>
+      <div class="features">
+        <div class="feature"><strong>Instructores profesionales</strong><p>Equipo con experiencia en competencia y enseñanza, enfocado en técnica y seguridad.</p></div>
+        <div class="feature"><strong>Horarios flexibles</strong><p>Clases mañana, tarde y noche para adaptarnos a tu rutina.</p></div>
+        <div class="feature"><strong>Ambiente seguro</strong><p>Instalaciones limpias y protocolos estrictos para tu tranquilidad.</p></div>
+      </div>
+      <img src="img/img-mini-banner-2.jpg" alt="Clase de baile" style="margin-top:40px;width:100%;max-height:420px;object-fit:cover">
+    </div>
+  </section>
+
+  <!-- CLASES -->
+  <section id="clases">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-title">Nuestras Clases</div>
+        <div class="section-sub">Programas para niños, jóvenes y adultos — desde principante hasta experto</div>
+      </div>
+      <div class="classes">
+        <article class="class-card"><img src="./img/caporales-img-1.avif" alt="Caporales"><div class="card-body"><h5>Caporales</h5><p>Danza Altiplánica con maravillosos pasos de macho caporal y caporalita.</p></div></article>
+        <article class="class-card"><img src="./img/selva-img-2.jpg" alt="Selva"><div class="card-body"><h5>Selva</h5><p>Conexión y musicalidad para parejas y solistas.</p></div></article>
+        <article class="class-card"><img src="./img/festejo-img-3.jpg" alt="Festejo"><div class="card-body"><h5>Festejo</h5><p>Danza afroperuana llena de ritmo, fuerza y alegría.</p></div></article>
+        <article class="class-card"><img src="./img/huaylarsh-img-4.jpg" alt="Huaylarsh"><div class="card-body"><h5>Huaylarsh</h5><p>Danza campesina vigorosa que expresa fuerza y alegría.</p></div></article>
+      </div>
+      <img src="img/img-mini-banner.jpg" alt="Grupo de baile" style="margin-top:40px;width:100%;max-height:420px;object-fit:cover">
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section id="galeria">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-title">Recuerdos</div>
+        <div class="section-sub">Momentos inolvidables de nuestro director</div>
+      </div>
+      <div class="gallery-grid">
+        <img src="img/img-profesor-1.jpg" alt="Caporales">
+        <img src="img/img-profesor-2.jpg" alt="Festejo">
+        <img src="img/img-profesor-3.jpg" alt="Dance 3">
+        <img src="img/img-profesor-4.jpg" alt="Dance 4">
+      </div>
+    </div>
+  </section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-title">Contáctanos e inscríbete</div>
+      <div class="section-sub">Déjanos tus datos y te contactamos para reservar tu primera clase.</div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-form">
+        
+   
+        <form id="contactForm">
+          <div class="field">
+            <label>Nombre</label>
+            <input type="text" id="nombre" placeholder="Tu nombre" required minlength="3">
+            <small class="error" style="color:#ff7ab6;display:none">Ingresa al menos 3 caracteres</small>
+          </div>
+
+          <div class="field">
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Tu correo" required>
+            <small class="error" style="color:#ff7ab6;display:none">Ingresa un correo válido</small>
+          </div>
+
+          <div class="field">
+            <label>Mensaje</label>
+            <textarea id="mensaje" rows="4" placeholder="Cuéntanos qué clase te interesa" required minlength="10"></textarea>
+            <small class="error" style="color:#ff7ab6;display:none">Tu mensaje debe tener al menos 10 caracteres</small>
+          </div>
+
+          <button class="btn-primary" type="submit">Enviar</button>
+        </form>
+        
+
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Danza Perú — Academia de Danza. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
